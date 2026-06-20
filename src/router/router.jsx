@@ -3,6 +3,7 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import MainLayout from "../layout/mainLayout";
 import Dashboard from "../view/dashboard/page/Dashboard";
 import Users from "../view/user/page/User";
+import Sells from "../view/seller/page/Seller";
 
 const RouterPath = () => {
   const router = createBrowserRouter([
@@ -26,6 +27,12 @@ const RouterPath = () => {
           <Users />
         </MainLayout>
       ),
+    },
+    {
+      path: "/seller",
+      element: <MainLayout>
+        <Sells />
+      </MainLayout>,
     },
     {
       path: "/report",
