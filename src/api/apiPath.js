@@ -12,14 +12,16 @@ export default class apiPath {
   static deleteCategory = `${baseUrl}/category/delete/`;
 
   // ---- product ----
-  sCustomer = `${baseUrl}/product/selAll`;
+  static getProduct = `${baseUrl}/product/selAll`;
+  static getProductOne = `${baseUrl}/product/selOne/`;
   static addProduct = `${baseUrl}/product/create`;
   static updateProduct = `${baseUrl}/product/update/`;
   static deleteProduct = `${baseUrl}/product/delete/`;
   static getProductByCategory = `${baseUrl}/product/selBy/`;
 
   // ---- customer ----
-  static getCustomer = `${baseUrl}/customer/`;
+  static getCustomer = `${baseUrl}/customer/selAll`;
+  static getCustomerOne = `${baseUrl}/customer/selOne/`;
   static addCustomer = `${baseUrl}/product/create`;
   static updateCustomer = `${baseUrl}/product/update/`;
   static deleteCustomer = `${baseUrl}/product/delete/`;

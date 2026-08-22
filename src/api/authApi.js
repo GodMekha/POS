@@ -17,6 +17,6 @@ export const LoginApi = async ({email, password }) => {
     console.log(response);
     return response; 
    } catch (error) {
-    return "";
+    return error;
   }
 }

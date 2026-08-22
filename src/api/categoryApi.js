@@ -4,7 +4,13 @@ import Cookies from "js-cookie"
 
 export const getCategoryApi = async () => {
   try {
-    const response = await axios.get(apiPath.getCategory);
+    const token = Cookies.get("token");
+    const response = await axios.get(apiPath.getCategory, {
+      headers: {
+        'Content-Type': 'multipart/form-data',
+        'Authorization': `Bearer ${token}`
+      }
+    });
     console.log(response);
     return response;
   } catch (error) {
@@ -14,7 +20,13 @@ export const getCategoryApi = async () => {
 
 export const getCategoryOneApi = async (id) => {
   try {
-    const response = await axios.get(apiPath.getCategoryOne + id);
+    const token = Cookies.get("token");
+    const response = await axios.get(apiPath.getCategoryOne + id, {
+      headers: {
+        'Content-Type': 'multipart/form-data',
+        'Authorization': `Bearer ${token}`
+      }
+    });
     console.log(response);
     return response;
   } catch (error) {
@@ -40,7 +52,7 @@ export const addCategoryApi = async (formData) => {
 export const updateCategoryApi = async (id, formData) => {
   try {
     const token = Cookies.get("token");
-    const response = await axios.put(apiPath.updateCategory + id , formData, {
+    const response = await axios.put(apiPath.updateCategory + id, formData, {
       headers: {
         'Content-Type': 'multipart/form-data',
         'Authorization': `Bearer ${token}`
@@ -55,7 +67,7 @@ export const updateCategoryApi = async (id, formData) => {
 export const deleteCategoryApi = async (id) => {
   try {
     const token = Cookies.get("token");
-    const response = await axios.delete(apiPath.deleteCategory + id , {
+    const response = await axios.delete(apiPath.deleteCategory + id, {
       headers: {
         'Content-Type': 'multipart/form-data',
         'Authorization': `Bearer ${token}`
