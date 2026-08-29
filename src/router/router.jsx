@@ -4,6 +4,7 @@ import MainLayout from "../layout/mainLayout";
 import Dashboard from "../view/dashboard/page/Dashboard";
 import Users from "../view/user/page/User";
 import Sells from "../view/seller/page/Seller";
+import LoginView from "../view/auth/LoginView";
 
 const RouterPath = () => {
   const router = createBrowserRouter([
@@ -41,6 +42,12 @@ const RouterPath = () => {
     {
       path: "/setting",
       element: <MainLayout>setting</MainLayout>,
+    },
+    {
+      path: "/login",
+      element: <MainLayout>
+        <LoginView />
+      </MainLayout>,
     },
   ]);
   return <RouterProvider router={router} />;

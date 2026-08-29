@@ -29,6 +29,7 @@ const SideBarComponents = ({ isOpen, setIsOpen }) => {
     { name: "ການຂາຍ", icon: ChartLine, page: "/seller" },
     { name: "ລາຍງານ", icon: FileText, page: "/user" },
     { name: "ການຕໍ່ສັນຍາ", icon: FilePlusCorner, page: "/contract" },
+    { name: "login", icon: FilePlusCorner, page: "/login" },
     { 
       name: "ຕັ້ງຄ່າ", 
       icon: Settings, 

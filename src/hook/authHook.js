@@ -10,17 +10,17 @@ export const useLogin = () => {
   const [user, setUser] = useState(null);
   const navigate = useNavigate();
 
-  const login = async ({ email, password }) => {
+  const login = async ({ phoneNumber, password }) => {
     setLoading(true);
     setError(null);
 
     try {
-      const result = await LoginApi({ email, password });
+      const result = await LoginApi({ phoneNumber, password });
 
       if (result.data.success === true) {
         setUser(result.data.data);
         SaveToken(result.data.data.token, result.data.data.refreshToken);
-        navigate('/home')
+        navigate('/seller')
         toast.success("Login successful");
       } else {
         setError(result.data.message);
@@ -29,7 +29,7 @@ export const useLogin = () => {
       setLoading(false);
     } catch (error) {
       setError(error.message);
-      toast.error(`Email and Password`);
+      toast.error(`Phone and Password`);
       setLoading(false);
     }
   }

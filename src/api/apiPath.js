@@ -1,8 +1,8 @@
-const baseUrl = "http://localhost:8000/api";
+const baseUrl = "http://localhost:3000/api/v1";
 
 export default class apiPath {
   // ----- login -----
-  static loginPath = `${baseUrl}/user/login/Admin`;
+  static loginPath = `${baseUrl}/auth/login`;
 
   // ---- category ----
   static addCategory = `${baseUrl}/category/create`;
