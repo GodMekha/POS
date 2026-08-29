@@ -1,16 +1,42 @@
-# React + Vite
+## 🛠️ Tech Stack
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Language
+- JavaScript (ES Modules)
 
-Currently, two official plugins are available:
+### Frontend
+- React 19
+- React Router DOM
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Styling
+- Tailwind CSS 4
 
-## React Compiler
+### Build Tool
+- Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Data Visualization
+- ApexCharts
+- React ApexCharts
 
-## Expanding the ESLint configuration
+### UI Libraries
+- Lucide React
+- React Icons
+- React Toastify
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### HTTP & Browser Utilities
+- Axios
+- js-cookie
+
+### Code Quality
+- ESLint
+- React Hooks ESLint Plugin
+
+## 🏗️ Architecture & Design
+
+The application follows a component-based frontend architecture built with React.
+
+- Reusable component structure
+- Centralized client-side routing
+- Shared application layout using `MainLayout`
+- Page/view-based organization
+- Global theme management using React Context API
+- Responsive utility-first styling with Tailwind CSS
