@@ -13,7 +13,7 @@ export const useCategory = () => {
       const result = await getCategoryApi();
 
       if (result.data.success) {
-        setCategory(result.data.data);
+        setCategory(result.data.data.data);
       } else {
         setError(result.data.message);
         toast.error(result.data.message || "Get category failed");

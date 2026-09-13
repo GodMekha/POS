@@ -5,9 +5,9 @@ export default class apiPath {
   static loginPath = `${baseUrl}/auth/login`;
 
   // ---- category ----
-  static addCategory = `${baseUrl}/category/create`;
-  static getCategory = `${baseUrl}/category/selAll`;
-  static getCategoryOne = `${baseUrl}/category/selOne/`;
+  static addCategory = `${baseUrl}/category/insert`;
+  static getCategory = `${baseUrl}/category/getAll`;
+  static getCategoryOne = `${baseUrl}/category/getOne/`;
   static updateCategory = `${baseUrl}/category/update/`;
   static deleteCategory = `${baseUrl}/category/delete/`;
 

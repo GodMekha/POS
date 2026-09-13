@@ -25,6 +25,7 @@ const SideBarComponents = ({ isOpen, setIsOpen }) => {
 
   const menus = [
     { name: "ໜ້າຫຼັກ", icon: LayoutDashboard, page: "/" },
+    { name: "Category", icon: LayoutDashboard, page: "/category" },
     { name: "ຂໍ້ມູນລູກຄ້າ", icon: User, page: "/user" },
     { name: "ການຂາຍ", icon: ChartLine, page: "/seller" },
     { name: "ລາຍງານ", icon: FileText, page: "/user" },

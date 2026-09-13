@@ -7,7 +7,7 @@ export const getCategoryApi = async () => {
     const token = Cookies.get("token");
     const response = await axios.get(apiPath.getCategory, {
       headers: {
-        'Content-Type': 'multipart/form-data',
+        'Content-Type': 'application/json',
         'Authorization': `Bearer ${token}`
       }
     });
